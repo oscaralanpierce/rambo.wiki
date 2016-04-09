@@ -10,5 +10,11 @@ Currently, Rambo supports Ruby versions 2.1.8 and newest. In our continuous inte
 
 For more information about continuous integration, please see below.
 
+### Rambo Packaging and Versioning
+Rambo is packaged using [Rubygems](https://rubygems.org), and versioned using [semantic versioning](http://semver.org) (often referred to as semver). In general, I will handle packaging and releases, so there is no need for contributors to worry about any of this. The exception would be if your contribution adds executable files. In general, please open an issue before doing this, since it would necessarily result in a significant change to the API. Beginning contributors in particular should work closely with maintainers on any such changes. We are here to help!
+
+### Testing
+Rambo is tested using [RSpec](http://rspec.info/) (for unit testing) and [Cucumber](https://github.com/cucumber/cucumber-ruby) for functional testing. If you haven't used these tools before, I recommend _[The RSpec Book](https://pragprog.com/book/achbd/the-rspec-book)_ and _[The Cucumber Book](https://pragprog.com/book/hwcuc/the-cucumber-book)_. _The Rspec Book_ contains a lot of good information about both RSpec and Cucumber.
+
 ## Structure
 Rambo is comprised of several classes, all namespaced under the `Rambo` module. 
