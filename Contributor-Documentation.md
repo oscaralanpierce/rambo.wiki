@@ -16,5 +16,7 @@ Rambo is packaged using [Rubygems](https://rubygems.org), and versioned using [s
 ### Testing
 Rambo is tested using [RSpec](http://rspec.info/) (for unit testing) and [Cucumber](https://github.com/cucumber/cucumber-ruby) for functional testing. If you haven't used these tools before, I recommend _[The RSpec Book](https://pragprog.com/book/achbd/the-rspec-book)_ and _[The Cucumber Book](https://pragprog.com/book/hwcuc/the-cucumber-book)_. _The Rspec Book_ contains a lot of good information about both RSpec and Cucumber.
 
+Any pull requests that change any Rambo API should be accompanied by passing unit tests in RSpec. Pull requests that change usage or output should include passing Cucumber features as well. When you make your pull request, Rambo's continuous integration will run your tests against the three most recent minor Ruby releases. If your tests don't pass, or your pull request causes existing tests to fail in any of these builds, changes will need to be made before the pull request is merged.
+
 ## Structure
 Rambo is comprised of several classes, all namespaced under the `Rambo` module. 
