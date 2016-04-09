@@ -1,1 +1,1 @@
-Welcome to the rambo wiki!
+Welcome to the Rambo wiki! This is the place to find documentation for existing and potential contributors. Please read the docs, update them if you notice discrepancies, and contact the maintainers if you have any further questions! Beginning contributors are welcome and encouraged to contribute to Rambo, and I'm happy to help you do so.
