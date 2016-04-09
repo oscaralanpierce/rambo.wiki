@@ -1,0 +1,14 @@
+This documentation is intended to provide contributors and potential contributors with information about the internals of Rambo. For a high-level explanation of what Rambo does and how to use it, please refer to the README. If you notice any discrepancies between the documentation and the actual structure or function of the app (either here or in the README), please fork the repo and make a pull request! This would be a great way for beginning contributors to get involved in an open source project.
+
+## Basics
+Rambo is written in Ruby. It is packaged using [Rubygems](https://rubygems.org). Those who have not used Ruby before but have used other languages may be familiar with an analogous form of packaging, such as Python eggs. Documentation for the Ruby language is available at [http://ruby-doc.org](http://ruby-doc.org). 
+
+### Ruby Version Managers
+If you haven't used Ruby before, you will first need to install Ruby. I recommend using a version manager like [RVM](https://rvm.io/), [rbenv](http://rbenv.org/), [chruby](https://github.com/postmodern/chruby), or [ruby-build](https://github.com/rbenv/ruby-build). Which one to use comes down to personal preference. Personally, I use RVM and may be able to provide some guidance as to how to install and use it if necessary. Be warned that installing Ruby version managing tools can be a bit of a pain, even for experienced developers, so you'll want to block out some time to do this.
+
+Currently, Rambo supports Ruby versions 2.1.8 and newest. In our continuous integration builds, it is tested against versions 2.1.8, 2.2.2, and 2.3.0. (2.3.0 will be incremented in CI when a new version is released, so for example, when version 2.3.1 is released, CI will be configured to test 2.1.8, 2.2.2, and 2.3.1.) New contributors are encouraged to use the latest Ruby version in development, while being mindful of backwards compatibility, since the older versions will eventually be deprecated as new versions are released. The maintainers are happy to answer any questions you may have about versioning and compatibility.
+
+For more information about continuous integration, please see below.
+
+## Structure
+Rambo is comprised of several classes, all namespaced under the `Rambo` module. 
