@@ -22,7 +22,7 @@ Any pull requests that change any Rambo API should be accompanied by passing uni
 Rambo uses [Travis CI](http://travis-ci.com) to run tests automatically when changes are pushed to master. The tests also run against any pull requests before they will be merged. Travis runs tests against three Ruby versions, currently 2.1.8, 2.2.2, and 2.3.0. All builds are expected to pass before any changes will be merged to master. I am happy to answer any questions you may have about Travis or about continuous integration in general.
 
 ### What to Contribute
-The most easy place to start contributing is with any changes you notice need to be made, no matter how small. Examples include:
+The easiest place to start contributing is with any changes you notice need to be made, no matter how small. Examples include:
 * Corrections to spelling and grammar
 * Updating documentation
 * Refactoring app code
@@ -33,8 +33,13 @@ Additionally, you're encouraged to contribute any new features or API changes yo
 
 If you don't have specific ideas, please - _please_ - look at the issue reports. I use Github issues extensively to track non-trivial issues that I cannot immediately take care of. Unless otherwise noted, contributions that resolve any of these issues - fully or partially - are much appreciated. Although most of the issues reported will require some work, I'll try to tag simpler issues with the `beginners` tag to give those just starting out an idea of which issues they can tackle. I'm available to help with any of the issues and encourage you to leave questions in the comments attached to the particular issue.
 
+If you still can't think of what to contribute and would like to help out, please consider contributing to the [JSON Test Data generator](https://github.com/danascheider/json_test_data) gem. That gem contains a lot of the business logic Rambo relies on to generate data for the tests it creates. The JSON Test Data gem also has open issues you can draw on for inspiration.
+
 ### How to Contribute
 Before making your pull request, please fork the repo and make your changes on a logically named branch in the fork. You are welcome to make a pull request before your changes are finished if you would like help or feedback earlier in the process. As noted above, please file an issue before submitting any larger changes to make sure those changes are consistent with the overall direction of the project.
 
-## Structure
-Rambo is comprised of several classes, all namespaced under the `Rambo` module. 
+## Directory Structure
+The bulk of Rambo's app code lives in the `lib` directory (although the main executable file is in `bin`). The `spec` directory mirrors the rest of the directory structure, so specs for `lib` code go in `/spec/lib`, and so on. Within the `lib` directory, major modules (such as `Rambo::RSpec`) have their own subdirectories.
+
+## App Structure
+Rambo is comprised of several classes, all namespaced under the `Rambo` module. These classes take care of Rambo's templating functions, which constitute a majority of the app. The biggest submodule is the `Rambo::RSpec` module, which lives in the `/lib/rspec` directory.
