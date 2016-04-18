@@ -22,6 +22,7 @@ Any pull requests that change any Rambo API should be accompanied by passing uni
 Rambo uses [Travis CI](http://travis-ci.com) to run tests automatically when changes are pushed to master. The tests also run against any pull requests before they will be merged. Travis runs tests against three Ruby versions, currently 2.1.8, 2.2.2, and 2.3.0. All builds are expected to pass before any changes will be merged to master. I am happy to answer any questions you may have about Travis or about continuous integration in general.
 
 ### What to Contribute
+#### Contributing to Rambo
 The easiest place to start contributing is with any changes you notice need to be made, no matter how small. Examples include:
 * Corrections to spelling and grammar
 * Updating documentation
@@ -33,7 +34,17 @@ Additionally, you're encouraged to contribute any new features or API changes yo
 
 If you don't have specific ideas, please - _please_ - look at the issue reports. I use Github issues extensively to track non-trivial issues that I cannot immediately take care of. Unless otherwise noted, contributions that resolve any of these issues - fully or partially - are much appreciated. Although most of the issues reported will require some work, I'll try to tag simpler issues with the `beginners` tag to give those just starting out an idea of which issues they can tackle. I'm available to help with any of the issues and encourage you to leave questions in the comments attached to the particular issue.
 
+If you're an experienced developer, code reviews are also very helpful. I review pull requests from other contributors, but feedback on my PRs is much appreciated.
+
 If you still can't think of what to contribute and would like to help out, please consider contributing to the [JSON Test Data generator](https://github.com/danascheider/json_test_data) gem. That gem contains a lot of the business logic Rambo relies on to generate data for the tests it creates. The JSON Test Data gem also has open issues you can draw on for inspiration.
+
+#### Contributing to Rambo Dependencies
+Rambo currently has three dependencies whose limited functionality is blocking its development:
+* [RAML-rb](https://github.com/jpb/raml-rb)
+* [JSON Test Data Generator](https://github.com/danascheider/json_test_data)
+* [Regexpert](https://github.com/danascheider/regexpert)
+
+I am a maintainer of each of these projects and am happy to discuss what kind of contributions would be most beneficial. Alternatively, I encourage you to take a look at the issue reports and see what's going on for yourself!
 
 ### How to Contribute
 Before making your pull request, please fork the repo and make your changes on a logically named branch in the fork. You are welcome to make a pull request before your changes are finished if you would like help or feedback earlier in the process. As noted above, please file an issue before submitting any larger changes to make sure those changes are consistent with the overall direction of the project.
