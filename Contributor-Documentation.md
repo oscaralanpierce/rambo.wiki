@@ -42,7 +42,7 @@ If you still can't think of what to contribute and would like to help out, pleas
 Rambo currently has three dependencies whose limited functionality is blocking its development:
 * [RAML-rb](https://github.com/jpb/raml-rb)
 * [JSON Test Data Generator](https://github.com/danascheider/json_test_data)
-* [Regexpert](https://github.com/danascheider/regexpert)
+* [RegXing](https://github.com/danascheider/regxing)
 
 I am a maintainer of each of these projects and am happy to discuss what kind of contributions would be most beneficial. Alternatively, I encourage you to take a look at the issue reports and see what's going on for yourself!
 
