@@ -7,3 +7,12 @@ Although there is comprehensive test coverage testing that Rambo generates the e
 It is unclear at this point how we will generate the appropriate data for testing each API. Although generating request data is not particularly problematic, creating the system state that will lead to particular responses will be less trivial. A non-exhaustive list of the specific challenges posed here includes:
 * **URI Parameters:** Given a resource called `/users` and a route `GET /users/:id`, what value should be used for the `:id` param, as this would internally depend on which users exist in the system?
 * **Response Bodies:** How will Rambo test that appropriate response bodies are returned, without knowing what resources are available to the system? Should Rambo-generated tests validate that the data returned by an endpoint are the correct ones, or should it simply validate that they match the schema? If the latter, what should Rambo do in the case that no schema is given and only an example is available?
+
+### Handling Nested Resources
+Rambo should be able to use recursion to handle nested resources, however, implementing this will depend on first solving the problem outlined above with generating valid URI parameters. 
+### Handling Multiple Routes
+Although Rambo may already be able to handle multiple routes under certain circumstances, this functionality is not tested and needs to be expanded. Additionally, there should be the option to create multiple spec files for different routes or resources, instead of just one long one.
+### Handling Multiple Request or Response Schemas
+RAML allows for multiple possible requests or responses to be defined for a given resource, whereas currently Rambo only supports testing a single possible request or response.
+### Getting Schemas or Examples from External Files
+RAML allows schemas or examples to be imported from external files so as not to complicate the main RAML file. Rambo should provide for this possibility. Furthermore, it should handle the case where the given schema or example is too long to fit comfortably inside the spec file itself.
