@@ -4,4 +4,6 @@ Current Rambo tests involve comparing Rambo output to fixture files. However, th
 
 Although there is comprehensive test coverage testing that Rambo generates the expected output, there are currently no tests that verify the generated tests actually work properly. We will need to determine a way to test this output.
 ### Generation of Test Data
-Stay tuned!
+It is unclear at this point how we will generate the appropriate data for testing each API. Although generating request data is not particularly problematic, creating the system state that will lead to particular responses will be less trivial. A non-exhaustive list of the specific challenges posed here includes:
+* **URI Parameters:** Given a resource called `/users` and a route `GET /users/:id`, what value should be used for the `:id` param, as this would internally depend on which users exist in the system?
+* **Response Bodies:** How will Rambo test that appropriate response bodies are returned, without knowing what resources are available to the system? Should Rambo-generated tests validate that the data returned by an endpoint are the correct ones, or should it simply validate that they match the schema? If the latter, what should Rambo do in the case that no schema is given and only an example is available?
