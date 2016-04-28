@@ -34,7 +34,7 @@ Additionally, you're encouraged to contribute any new features or API changes yo
 
 If you don't have specific ideas, please - _please_ - look at the issue reports. I use Github issues extensively to track non-trivial issues that I cannot immediately take care of. Unless otherwise noted, contributions that resolve any of these issues - fully or partially - are much appreciated. Although most of the issues reported will require some work, I'll try to tag simpler issues with the `beginners` tag to give those just starting out an idea of which issues they can tackle. I'm available to help with any of the issues and encourage you to leave questions in the comments attached to the particular issue.
 
-If you're an experienced developer, code reviews are also very helpful. I review pull requests from other contributors, but feedback on my PRs is much appreciated.
+If you're an experienced developer, code reviews are also very helpful. I review pull requests from other contributors, but feedback on my own PRs is much appreciated. Additionally, I would often find pairing very helpful.
 
 If you still can't think of what to contribute and would like to help out, please consider contributing to the [JSON Test Data generator](https://github.com/danascheider/json_test_data) gem. That gem contains a lot of the business logic Rambo relies on to generate data for the tests it creates. The JSON Test Data gem also has open issues you can draw on for inspiration.
 
