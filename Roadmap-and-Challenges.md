@@ -14,5 +14,3 @@ Rambo should be able to use recursion to handle nested resources, however, imple
 Although Rambo may already be able to handle multiple routes under certain circumstances, this functionality is not tested and needs to be expanded. Additionally, there should be the option to create multiple spec files for different routes or resources, instead of just one long one.
 ### Handling Multiple Request or Response Schemas
 RAML allows for multiple possible requests or responses to be defined for a given resource, whereas currently Rambo only supports testing a single possible request or response.
-### Getting Schemas or Examples from External Files
-RAML allows schemas or examples to be imported from external files so as not to complicate the main RAML file. Rambo should provide for this possibility. Furthermore, it should handle the case where the given schema or example is too long to fit comfortably inside the spec file itself.
