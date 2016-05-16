@@ -10,7 +10,12 @@ It is unclear at this point how we will generate the appropriate data for testin
 
 ### Handling Nested Resources
 Rambo should be able to use recursion to handle nested resources, however, implementing this will depend on first solving the problem outlined above with generating valid URI parameters. 
+
 ### Handling Multiple Routes
-Although Rambo may already be able to handle multiple routes under certain circumstances, this functionality is not tested and needs to be expanded. Additionally, there should be the option to create multiple spec files for different routes or resources, instead of just one long one.
+Although Rambo does generate tests for multiple routes, this functionality is not tested and needs to be expanded. Additionally, there should be the option to create multiple spec files for different routes or resources, instead of just one long one.
+
 ### Handling Multiple Request or Response Schemas
 RAML allows for multiple possible requests or responses to be defined for a given resource, whereas currently Rambo only supports testing a single possible request or response.
+
+### Testing Routes with Request Bodies
+Currently, Rambo is only set up to test GET requests, which do not support request bodies. However, other kinds of requests will need to include request bodies in the tests. These should be added to the generated RSpec in accordance with the given RAML.
