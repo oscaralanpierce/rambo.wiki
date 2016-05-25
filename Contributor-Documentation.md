@@ -30,6 +30,7 @@ The easiest place to start contributing is with any changes you notice need to b
 * Refactoring tests
 * Changing the directory structure to be neater or more logical
 * Updating dependencies
+
 Additionally, you're encouraged to contribute any new features or API changes you'd like to see. Before doing so, please open an issue to make sure the change will be accepted and to get suggestions for implementation.
 
 If you don't have specific ideas, please - _please_ - look at the issue reports. I use Github issues extensively to track non-trivial issues that I cannot immediately take care of. Unless otherwise noted, contributions that resolve any of these issues - fully or partially - are much appreciated. Although most of the issues reported will require some work, I'll try to tag simpler issues with the `beginners` tag to give those just starting out an idea of which issues they can tackle. I'm available to help with any of the issues and encourage you to leave questions in the comments attached to the particular issue.
