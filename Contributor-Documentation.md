@@ -39,12 +39,11 @@ If you're an experienced developer, code reviews are also very helpful. I review
 If you still can't think of what to contribute and would like to help out, please consider contributing to the [JSON Test Data generator](https://github.com/danascheider/json_test_data) gem. That gem contains a lot of the business logic Rambo relies on to generate data for the tests it creates. The JSON Test Data gem also has open issues you can draw on for inspiration.
 
 #### Contributing to Rambo Dependencies
-Rambo currently has three dependencies whose limited functionality is blocking its development:
+Rambo currently has two dependencies whose limited functionality is blocking its development:
 * [RAML-rb](https://github.com/jpb/raml-rb)
 * [JSON Test Data Generator](https://github.com/danascheider/json_test_data)
-* [RegXing](https://github.com/danascheider/regxing)
 
-I am a maintainer of each of these projects and am happy to discuss what kind of contributions would be most beneficial. Alternatively, I encourage you to take a look at the issue reports and see what's going on for yourself!
+I am a maintainer of both of these projects and am happy to discuss what kind of contributions would be most beneficial. Alternatively, I encourage you to take a look at the issue reports and see what's going on for yourself!
 
 ### How to Contribute
 Before making your pull request, please fork the repo and make your changes on a logically named branch in the fork. You are welcome to make a pull request before your changes are finished if you would like help or feedback earlier in the process. As noted above, please file an issue before submitting any larger changes to make sure those changes are consistent with the overall direction of the project.
