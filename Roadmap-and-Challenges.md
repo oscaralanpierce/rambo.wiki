@@ -19,3 +19,6 @@ RAML allows for multiple possible requests or responses to be defined for a give
 
 ### Testing Routes with Request Bodies
 Currently, Rambo is only set up to test GET requests, which do not support request bodies. However, other kinds of requests will need to include request bodies in the tests. These should be added to the generated RSpec in accordance with the given RAML.
+
+### Generating Data when Properties Depend on Each Other
+Rambo uses the [JSON Test Data](https://github.com/danascheider/json_test_data) gem to generate the request bodies that are sent to an endpoint when the Rambo tests are run. One problem I've run into is that, in some cases, different values in the request bodies depend on each other. For example, acceptable values of a `"state"` attribute might be dependent on the value of the `"country"` attribute. Changes will need to be made to either Rambo or JSON Test Data to account for this. (I am the author of JSON Test Data, so I can assure you that any PRs will be reviewed promptly.)
