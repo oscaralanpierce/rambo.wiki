@@ -6,7 +6,7 @@ Although there is comprehensive test coverage testing that Rambo generates the e
 ### Generation of Test Data
 It is unclear at this point how we will generate the appropriate data for testing each API. Although generating request data is not particularly problematic, creating the system state that will lead to particular responses will be less trivial. A non-exhaustive list of the specific challenges posed here includes:
 * **URI Parameters:** Given a resource called `/users` and a route `GET /users/:id`, what value should be used for the `:id` param, as this would internally depend on which users exist in the system?
-* **Response Bodies:** How will Rambo test that appropriate response bodies are returned, without knowing what resources are available to the system? Should Rambo-generated tests validate that the data returned by an endpoint are the correct ones, or should it simply validate that they match the schema? If the latter, what should Rambo do in the case that no schema is given and only an example is available?
+* **Response Bodies:** How will Rambo test that appropriate response bodies are returned, without knowing what resources are available to the system? Should Rambo-generated tests validate that the data returned by an endpoint are the correct ones, or should it simply validate that they match the schema? If the latter, what should Rambo do in the case that no schema is given and only an example is available? (Currently, Rambo does test that the response matches a schema.)
 
 ### Handling Nested Resources
 Rambo should be able to use recursion to handle nested resources, however, implementing this will depend on first solving the problem outlined above with generating valid URI parameters. 
