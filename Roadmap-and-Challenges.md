@@ -19,3 +19,6 @@ RAML allows for multiple possible requests or responses to be defined for a give
 
 ### Generating Data when Properties Depend on Each Other
 Rambo uses the [JSON Test Data](https://github.com/danascheider/json_test_data) gem to generate the request bodies that are sent to an endpoint when the Rambo tests are run. One problem I've run into is that, in some cases, different values in the request bodies depend on each other. For example, acceptable values of a `"state"` attribute might be dependent on the value of the `"country"` attribute. Changes will need to be made to either Rambo or JSON Test Data to account for this. (I am the author of JSON Test Data, so I can assure you that any PRs will be reviewed promptly.)
+
+#### Resources
+There are options with JSON Schema to handle this contingency. An example can be found [here](http://stackoverflow.com/questions/9029524/json-schema-specify-field-is-required-based-on-value-of-another-field). There is also an open issue in the JSON Test Data repo addressing this.
